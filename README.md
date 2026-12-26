@@ -20,6 +20,7 @@ I take apps from design to backend to store release, and I'm open to freelance a
 
 | Project | What it does | Built with |
 |---|---|---|
+| [**Planproof**](https://github.com/sohaibzahid197/planproof) | MCP server and review console that lets a human approve an AI agent's GitHub changes before they run, then checks the results. Built for Agent Stack 48. | TypeScript, Node.js, MCP, SQLite |
 | [**Lazarus**](https://github.com/sohaibzahid197/lazarus) | Turns an old Android phone into a free AI server that answers anyone by plain SMS, in English or Urdu. Built for Kiroween 2026. | TypeScript, React Native |
 | [**VANE**](https://github.com/sohaibzahid197/VANE) | Crypto signal app for iOS and Android, with a Node pipeline that publishes signals to Firestore on a GitHub Actions schedule. | React Native, TypeScript, Firebase |
 | [**CareerSync**](https://github.com/sohaibzahid197/CareerSync) | AI-powered job hunting app with a Node.js backend. | JavaScript, Node.js |
@@ -32,6 +33,11 @@ I take apps from design to backend to store release, and I'm open to freelance a
 | 🐾 **Pet Health**<br>Vaccination and medication records for iOS | 🌲 **TimberLens**<br>Mobile app built with TypeScript | 🥗 **Halal food scanner**<br>Scan food products to check halal status |
 | 📿 **Digital Tasbih & Zikr Counter**<br>Count and track daily zikr | 🎁 **SantaDrop**<br>Secret Santa draw | ✨ **Vivid AI**<br>AI-powered mobile app |
 | 🧾 **InoBill** | 🍱 **BiteSet** | 🕰️ **PastLight** |
+
+## Hackathons
+
+**AGENT STACK 48: AI Agents & Tools Hackathon** (lablab.build, December 2026)<br>
+Submitted Planproof: [submission](https://lablab.build/ai-hackathons/agent-stack-48-ai-agents-hackathon/planproof/planproof-plan-it-approve-it-prove-it) · [certificate](https://lablab.build/u/@sohaib_zahid802/ai-hackathons/agent-stack-48-ai-agents-hackathon/certificate) · [lablab profile](https://lablab.build/u/@sohaib_zahid802)
 
 ## Skills
 
